@@ -3,7 +3,7 @@ import React from 'react'
 const Basis = () => {
   return (
     <input type='text' placeholder='EnterName'/>
-    <button onClick={} >Submit</button>
+    <button onClick={submit} >Submit</button>
   )
 }
 
