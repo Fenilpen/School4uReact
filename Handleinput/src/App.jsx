@@ -2,7 +2,9 @@ import { useState } from 'react'
 import './App.css'
 
 function App() {
-  const [State, setState] = useState(0)
+  function submit(){
+    
+  }
 
   return (
     <>
