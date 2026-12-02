@@ -8,9 +8,7 @@ function App() {
 
   return (
     <>
-      <input type="text" value={State} placeholder='enter name' onChange={ (e)=>{
-      setState(e.target.value)
-      } }/>
+      <input type="text" value={State} placeholder='enter name'/>
 
       <br />
       <br />
