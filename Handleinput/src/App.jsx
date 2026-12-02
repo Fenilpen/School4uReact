@@ -13,7 +13,7 @@ function App() {
       <br />
       <br />
       
-  <button onClick={()=>setState("")}>Clear</button>
+  <button onClick={submit}>Clear</button>
    <h1>{State}</h1>
     </>
   )
