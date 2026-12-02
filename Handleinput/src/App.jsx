@@ -14,7 +14,6 @@ function App() {
       <br />
       
   <button onClick={submit}>Clear</button>
-   <h1>{State}</h1>
     </>
   )
 }
