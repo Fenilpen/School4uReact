@@ -3,7 +3,7 @@ import './App.css'
 
 function App() {
 
-  const inputRef = useRef
+  const inputRef = useRef()
   
   function submit(){
     
