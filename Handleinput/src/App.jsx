@@ -1,7 +1,10 @@
-import { useState } from 'react'
+import { useState,useRef } from 'react'
 import './App.css'
 
 function App() {
+
+  const inputRef = useRef
+  
   function submit(){
     
   }
