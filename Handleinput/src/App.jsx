@@ -13,7 +13,7 @@ function App() {
       <br />
       <br />
       
-  <button onClick={submit}>Clear</button>
+      <button onClick={submit}>Submit</button>
     </>
   )
 }
