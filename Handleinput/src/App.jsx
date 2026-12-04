@@ -11,7 +11,7 @@ function App() {
 
   return (
     <>
-      <input type="text" value={State} placeholder='enter name'/>
+      <input ref={inputRef} type="text" value={State} placeholder='enter name'/>
 
       <br />
       <br />
