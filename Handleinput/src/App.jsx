@@ -17,7 +17,7 @@ function App() {
       <br />
       
       <button onClick={submit}>Submit</button>
-      <h1>{inputRef.current.value}</h1>
+      <h1>{inputRef?.current?.value}</h1>
     </>
   )
 }
