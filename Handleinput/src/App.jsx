@@ -10,3 +10,6 @@ const App = () => {
 }
 
 export default App
+
+//Multiple inout fields
+// when handling multiple inputs,use one state object.
