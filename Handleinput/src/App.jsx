@@ -3,6 +3,7 @@ import './App.css'
 
 const App = () => {
   return (
+    <input type="text" placeholder='Enter Name' />
     <input type="text" placeholder='Enter Email' />
   )
 }
