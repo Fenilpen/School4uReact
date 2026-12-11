@@ -5,6 +5,7 @@ const App = () => {
   return (
     <>
     <input type="text" placeholder='Enter Name' />
+      <br /> <br />
     <input type="text" placeholder='Enter Email' />
     </>
   )
