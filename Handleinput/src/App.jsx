@@ -2,6 +2,8 @@ import React from 'react'
 import './App.css'
 
 const App = () => {
+  const [name,setName] = useState("")
+  
   return (
     <>
     <input type="text" placeholder='Enter Name' />
