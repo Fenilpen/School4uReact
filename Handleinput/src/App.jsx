@@ -5,7 +5,7 @@ const App = () => {
   const [name,setName] = useState("")
   const [email,setEmail] = useState("")
 
-  const function nameHandler () {
+  const nameHandler = () => {
     
   }
   
