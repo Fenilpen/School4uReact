@@ -6,7 +6,7 @@ const App = () => {
   const [email,setEmail] = useState("")
 
   const nameHandler = (e) => {
-    
+    setName(e.target.value)
   }
   
   return (
