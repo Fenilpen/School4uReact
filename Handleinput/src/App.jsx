@@ -8,6 +8,10 @@ const App = () => {
   const nameHandler = (e) => {
     setName(e.target.value)
   }
+
+  const emailHandler = () => {
+    
+  }
   
   return (
     <>
