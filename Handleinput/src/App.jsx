@@ -9,7 +9,7 @@ const App = () => {
     setName(e.target.value)
   }
 
-  const emailHandler = () => {
+  const emailHandler = (e) => {
     setEmail(e.target.value)
   }
   
