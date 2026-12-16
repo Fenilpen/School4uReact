@@ -10,7 +10,7 @@ const App = () => {
   }
 
   const emailHandler = () => {
-    
+    setEmail(e.target.value)
   }
   
   return (
