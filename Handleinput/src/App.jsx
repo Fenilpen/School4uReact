@@ -18,7 +18,9 @@ const App = () => {
     <input type="text" placeholder='Enter Name' onChange={nameHandler} />
       <br /> <br />
     <input type="text" placeholder='Enter Email' onChange={emailHandler} />
+    
     <button></button>
+    <p>{name}</p>
     </>
   )
 }
