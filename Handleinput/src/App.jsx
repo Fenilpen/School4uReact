@@ -21,6 +21,7 @@ const App = () => {
     
     <button></button>
     <p>{name}</p>
+    <p>{email}</p>
     </>
   )
 }
