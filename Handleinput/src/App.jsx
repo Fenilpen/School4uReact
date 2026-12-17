@@ -19,7 +19,7 @@ const App = () => {
       <br /> <br />
     <input type="text" placeholder='Enter Email' onChange={emailHandler} />
     
-    <button></button>
+    <button>Clear</button>
     <p>{name}</p>
     <p>{email}</p>
     </>
