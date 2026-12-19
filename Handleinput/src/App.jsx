@@ -15,6 +15,7 @@ const App = () => {
 
   const clearHandler = () => {
     setName("")
+    setEmail("")
   }
   
   return (
