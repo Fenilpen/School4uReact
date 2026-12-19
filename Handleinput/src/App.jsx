@@ -13,7 +13,9 @@ const App = () => {
     setEmail(e.target.value)
   }
 
-  const clearHandler = () => {}
+  const clearHandler = () => {
+    setName("")
+  }
   
   return (
     <>
