@@ -21,9 +21,10 @@ const App = () => {
   return (
     <>
     <input type="text" placeholder='Enter Name' onChange={nameHandler} />
-      <br /> <br />
+    <br /> <br />
     <input type="text" placeholder='Enter Email' onChange={emailHandler} />
-    
+
+    <br /><br />
     <button onClick={clearHandler} >Clear</button>
     <p>{name}</p>
     <p>{email}</p>
@@ -33,7 +34,7 @@ const App = () => {
 
 export default App
 
-//Multiple inout fields
+//Multiple input fields
 // when handling multiple inputs,use one state object.
 // dynamic key [name];value
 // spred operator...prev to keep previous data intact
