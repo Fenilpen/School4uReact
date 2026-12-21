@@ -17,6 +17,8 @@ const App = () => {
   //   setName("")
   //   setEmail("")
   // }
+
+  const [data,setData] = useState()
   
   return (
     <>
