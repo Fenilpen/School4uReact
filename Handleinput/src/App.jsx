@@ -2,21 +2,21 @@ import React from 'react'
 import './App.css'
 
 const App = () => {
-  const [name,setName] = useState("")
-  const [email,setEmail] = useState("")
+  // const [name,setName] = useState("")
+  // const [email,setEmail] = useState("")
 
-  const nameHandler = (e) => {
-    setName(e.target.value)
-  }
+  // const nameHandler = (e) => {
+  //   setName(e.target.value)
+  // }
 
-  const emailHandler = (e) => {
-    setEmail(e.target.value)
-  }
+  // const emailHandler = (e) => {
+  //   setEmail(e.target.value)
+  // }
 
-  const clearHandler = () => {
-    setName("")
-    setEmail("")
-  }
+  // const clearHandler = () => {
+  //   setName("")
+  //   setEmail("")
+  // }
   
   return (
     <>
