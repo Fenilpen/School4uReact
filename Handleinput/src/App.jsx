@@ -18,7 +18,9 @@ const App = () => {
   //   setEmail("")
   // }
 
-  const [data,setData] = useState()
+  const [data,setData] = useState({
+    
+  })
   
   return (
     <>
