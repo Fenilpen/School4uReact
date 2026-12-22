@@ -19,7 +19,7 @@ const App = () => {
   // }
 
   const [data,setData] = useState({
-    
+    name:"",
   })
   
   return (
