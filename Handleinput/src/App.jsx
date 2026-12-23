@@ -22,6 +22,10 @@ const App = () => {
     name:"",
     email:"",
   })
+
+  function nameHandler(){
+    
+  }
   
   return (
     <>
