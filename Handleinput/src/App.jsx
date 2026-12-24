@@ -23,8 +23,8 @@ const App = () => {
     email:"",
   })
 
-  function nameHandler(){
-    
+  function nameHandler(e){
+    setData()
   }
   
   return (
