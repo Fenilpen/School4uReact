@@ -24,7 +24,7 @@ const App = () => {
   })
 
   function nameHandler(e){
-    setData({...data})
+    setData({...data, name:e.target.value})
   }
   
   return (
