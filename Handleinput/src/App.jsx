@@ -26,6 +26,10 @@ const App = () => {
   function nameHandler(e){
     setData({...data, name:e.target.value})
   }
+
+  function emailHandler(){
+    
+  }
   
   return (
     <>
