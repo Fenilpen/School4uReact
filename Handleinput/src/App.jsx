@@ -38,7 +38,7 @@ const App = () => {
     <br /><br />
     <button onClick={clearHandler} >Clear</button>
     <p>{data.name}</p>
-    <p>{email}</p>
+    <p>{data.email}</p>
     </>
   )
 }
