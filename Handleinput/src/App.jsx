@@ -30,6 +30,10 @@ const App = () => {
   function emailHandler(){
     
   }
+
+  function clearHandler(){
+    
+  }
   
   return (
     <>
