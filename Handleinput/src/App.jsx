@@ -28,7 +28,7 @@ const App = () => {
   }
 
   function emailHandler(e){
-    
+    setData()
   }
 
   function clearHandler(e){
