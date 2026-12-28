@@ -28,7 +28,7 @@ const App = () => {
   }
 
   function emailHandler(e){
-    setData({...data})
+    setData({...data, email: e.target.value})
   }
 
   function clearHandler(e){
