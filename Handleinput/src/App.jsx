@@ -32,7 +32,7 @@ const App = () => {
   }
 
   function clearHandler(e){
-    
+    setData()
   }
   
   return (
