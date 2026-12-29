@@ -24,7 +24,13 @@ const App = () => {
   })
 
   function nameHandler(e){
-    setData({...data, name:e.target.value})
+    setData((prev)=>(
+      {
+        ...prev,
+        name: e.name.value
+
+      }
+    ))
   }
 
   function emailHandler(e){
