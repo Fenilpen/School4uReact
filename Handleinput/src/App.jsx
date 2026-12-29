@@ -32,7 +32,10 @@ const App = () => {
   }
 
   function clearHandler(e){
-    setData()
+    setData({
+      name:"",
+      email:""
+    })
   }
   
   return (
