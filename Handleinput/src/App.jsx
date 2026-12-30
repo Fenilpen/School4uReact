@@ -25,7 +25,7 @@ const App = () => {
 
   function nameHandler(e){
     const alpha = "name"
-    setData({...prev,name: e.terget.value})
+    setData({...prev,alpha: e.terget.value})
   }
 
   function emailHandler(e){
