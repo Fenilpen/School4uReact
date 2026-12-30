@@ -24,6 +24,7 @@ const App = () => {
   })
 
   function nameHandler(e){
+    const alpha = "name"
     setData({...prev,name: e.terget.value})
   }
 
