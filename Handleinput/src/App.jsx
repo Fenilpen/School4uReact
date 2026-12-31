@@ -41,7 +41,7 @@ const App = () => {
   
   return (
     <>
-    <input type="text" value={data.name} placeholder='Enter Name' onChange={()=>{
+    <input type="text" name="name" value={data.name} placeholder='Enter Name' onChange={()=>{
       
     }} />
     <br /> <br />
