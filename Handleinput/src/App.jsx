@@ -45,7 +45,7 @@ const App = () => {
       
     }} />
     <br /> <br />
-    <input type="text" placeholder='Enter Email' onChange={emailHandler} />
+    <input type="text" name="email" placeholder='Enter Email' onChange={emailHandler} />
 
     <br /><br />
     <button onClick={clearHandler} >Clear</button>
