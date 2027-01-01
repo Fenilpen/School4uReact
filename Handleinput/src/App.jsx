@@ -32,6 +32,10 @@ const App = () => {
     setData({...data, email: e.target.value})
   }
 
+  function inputHandler () {
+    
+  }
+  
   function clearHandler(e){
     setData({
       name:"",
