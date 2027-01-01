@@ -23,7 +23,7 @@ const App = () => {
     email:"",
   })
 
-  function inputHandler () {
+  function inputHandler (e) {
     
   }
   
@@ -36,11 +36,9 @@ const App = () => {
   
   return (
     <>
-    <input type="text" name="name" value={data.name} placeholder='Enter Name' onChange={()=>{
-      
-    }} />
+    <input type="text" name="name" value={data.name} placeholder='Enter Name' onChange={inputHandler}/>
     <br /> <br />
-    <input type="text" name="email" placeholder='Enter Email' onChange={emailHandler} />
+    <input type="text" name="email" placeholder='Enter Email' onChange={inputHandler} />
 
     <br /><br />
     <button onClick={clearHandler} >Clear</button>
