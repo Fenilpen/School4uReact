@@ -25,6 +25,7 @@ const App = () => {
 
   function inputHandler (e) {
     setData({...data})
+    const {name,value} = e.target
   }
   
   function clearHandler(e){
