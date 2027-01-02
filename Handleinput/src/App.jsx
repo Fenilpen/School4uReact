@@ -24,7 +24,7 @@ const App = () => {
   })
 
   function inputHandler (e) {
-    
+    setData({...data})
   }
   
   function clearHandler(e){
